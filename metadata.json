@@ -1,0 +1,5 @@
+{
+  "name": "LATEX_CUONGVIP03",
+  "description": "Một ứng dụng để chuyển đổi hình ảnh và PDF sang mã LaTeX bằng AI. Người dùng có thể chỉnh sửa và dịch mã LaTeX sang tiếng Việt.",
+  "requestFramePermissions": []
+}
